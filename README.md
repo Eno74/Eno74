@@ -1,3 +1,3 @@
-세상을 인식하는 중.
+Perceiving the world.
 
 eno.tetris@gmail.com
